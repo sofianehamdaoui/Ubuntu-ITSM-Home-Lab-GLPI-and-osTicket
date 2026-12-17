@@ -3,7 +3,7 @@
 **Started:** November 27, 2026  
 **Purpose:** Prepare an Ubuntu Server VM as a reusable starting point for the planned GLPI and osTicket deployments.  
 **Environment recorded:** Proxmox VM named `itsm-lab`, 4 vCPUs, 6 GiB RAM, 40 GiB virtual disk.  
-**Snapshot recorded:** `glpi-osticket-01-after-install` — an Ubuntu installation snapshot, not an application-deployment snapshot.
+**Snapshot recorded:** `glpi-osticket-01-after-install`
 
 I used one interface for management and a separate interface for outbound connectivity. I administered the VM from a Fedora workstation over the management network. The second interface received its address through DHCP.
 
@@ -31,7 +31,7 @@ $:/var/lib/vz/template/iso# echo "e907d92eeec9df64163a7e454cbc8d7755e8ddc7ed42f9
 ubuntu-24.04.3-live-server-amd64.iso: FAILED
 sha256sum: WARNING: 1 computed checksum did NOT match
 $:/var/lib/vz/template/iso# echo "c3514bf0056180d09376462a7a1b4f213c1d6e8ea67fae5c25099c6fd3d8274b  ubuntu-24.04.3-live-server-amd64.iso" | sha256sum -c
-ubuntu-24.04.3-live-server-amd64.iso: OK 
+ubuntu-24.04.3-live-server-amd64.iso: OK
 ```
 
 ## 2. Create and install the VM

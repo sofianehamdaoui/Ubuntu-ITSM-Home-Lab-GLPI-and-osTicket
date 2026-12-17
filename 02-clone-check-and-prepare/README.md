@@ -3,7 +3,7 @@
 **Date in notes:** December 6, 2026  
 **Purpose:** Create an isolated full clone of the Ubuntu baseline and prepare its identity, management network, SSH access, and firewall for a later osTicket installation.  
 **Source and clone:** Proxmox guests recorded as VM `110` (`itsm-lab`) and VM `111` (`osticket`); IDs and network identifiers have been generalized in commands below.  
-**Snapshot recorded:** `lab-03-before` (snapshot scope and timing need confirmation before publication).
+**Snapshot recorded:** `lab-03-before`
 
 ## 1. Check the source VM and available storage
 
